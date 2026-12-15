@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=78.1.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "colorgui-agent"
+version = "0.1.0"
+description = "A two-screenshot mobile GUI agent with synchronous visual memory"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["openai>=1.40", "pillow>=10.3"]
+
+[tool.setuptools]
+packages = ["colorgui"]
+
+[tool.setuptools.package-data]
+colorgui = ["apps.json"]
