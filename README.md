@@ -8,7 +8,7 @@
 
 <p align="center">English | <a href="README_zh.md">简体中文</a></p>
 
-ColorGUI Agent is a lightweight version of mobile GUI agent. It keeps only the agent workflow: planning, two-screenshot memory compression, and action decision.
+ColorGUI Agent is a lightweight mobile GUI agent that plans tasks, compresses memory using two screenshots, and decides which action to take next.
 
 This repository is a reference implementation of the ColorGUI agent workflow, intended for research and demonstration. It controls an Android phone over USB with adb. Performance in real-world use or on public benchmarks depends on the device setup and the harness, so you may need to adapt the harness to your own devices and tasks.
 
